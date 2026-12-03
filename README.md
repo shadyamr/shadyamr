@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://shadyxo.xyz">Portfolio</a> •
-  <a href="mailto:contact@shadyxo.xyz">Email</a>
+  <a href="https://shadyxo.dev">Portfolio</a> •
+  <a href="mailto:contact@shadyxo.dev">Email</a>
 </p>
 
 -----------------------------------------------------------
